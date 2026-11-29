@@ -1,9 +1,12 @@
 import pandas as pd
 import numpy as np
+from pathlib import Path
 
-train = pd.read_csv("data/train.csv")
-later = pd.read_csv("data/later.csv")
-holdout = pd.read_csv("data/holdout_features.csv")
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+train = pd.read_csv(BASE_DIR / "data/raw/train.csv")
+later = pd.read_csv(BASE_DIR / "data/raw/later.csv")
+holdout = pd.read_csv(BASE_DIR / "data/raw/holdout_features.csv")
 
 print("--- 1. LEAKING COLUMN ---")
 extra_cols = [c for c in train.columns if c not in holdout.columns and c != "yield_qtl_per_acre"]
