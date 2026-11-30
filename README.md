@@ -9,7 +9,7 @@
 
 ## Group Members
 - S24CSEU0978 - Aditya Kumar
-- S24CSEU0993 - Shradhey Mishra
+- S24CSEU0993 - [Shradhey Mishra](https://github.com/shradheymishra)
 - S24CSEU0976 - Kanak Kapil
 - S24CSEU0313 - Ramita Gaur
 - S24CSEU0977 - Arishita
